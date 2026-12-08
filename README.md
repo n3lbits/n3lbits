@@ -16,13 +16,13 @@
  
  ## What I'm Working on:
 
- Lately my focus has been on Completing the BACS program at SANS Technology Institute, <s>currently studying for</s> PASSED! GCIA, currently working through SEC497 - Practical OSINT (and loving it!) and completing the internship with the Internet Storm Center.
+ Lately my focus has been on Completing the BACS program at SANS Technology Institute, <s>currently studying for</s> PASSED! GCIA, and GOSI (SEC497 - Practical OSINT). Recently completed the internship with the Internet Storm Center and am preparing now for the GIAC Linux Incident Responder certification (GLIR - FOR577).
 
  Also:
  - Continuous skill building
  - Pro Bono Investigative and OSINT Work
  - Volunteer Activity
- <!--Things have changed Very active on <a href="https://tryhackme.com/r/p/n3lbits">TryHackMe.</a> <i>See below</i></li>
+ <!--Things have changed on <a href="https://tryhackme.com/r/p/n3lbits">TryHackMe.</a> <i>See below</i></li>
 
 
 <details><summary>THM activities</summary>
